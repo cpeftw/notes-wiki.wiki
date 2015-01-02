@@ -1,3 +1,15 @@
+CPAN 2015 Pull Request Challenge
+----
+1) Fork projectname via Web UI
+2) git clone https://github.com/cpeftw/insert-projectname-here.git
+3) make edits to insert-modifiedfiles-here (Padre IDE)
+4) cd insert-projectname-here
+5) git add /path/to/modifiedfile(s)
+6) git commit -m "insert-commitmessage-here"
+7) git push
+8) Create pull request via Web UI
+
+
 https://www.crypto101.io
 
 http://smashthestack.org
