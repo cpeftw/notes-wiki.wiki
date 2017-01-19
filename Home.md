@@ -1,5 +1,8 @@
-CPAN 2015 Pull Request Challenge
+Curated AWS materials:
+https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
 
+----
+CPAN 2015 Pull Request Challenge
 ----
 
 1) Fork projectname via Web UI
